@@ -8,7 +8,10 @@
 ### Steps to Write DDL File 
 1. Click the `Create DDL` button in the bottom right. 
 
+[[images/ddl_1.png]]
+
 2. If you get a `You have not selected a path that contains valid output definition files yet` select ok, and then navigate to the folder with the desired output and select it. Must be pointing to the folder that contains the .class file for the output definition
+
 
 3. Choose which SQL product you would like to use 
 
