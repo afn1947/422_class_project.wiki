@@ -6,3 +6,17 @@
 
 
 ### Steps to Write DDL File 
+1. Click the `Create DDL` button in the bottom right. 
+
+2. If you get a `You have not selected a path that contains valid output definition files yet` select ok, and then navigate to the folder with the desired output and select it. Must be pointing to the folder that contains the .class file for the output definition
+
+3. Choose which SQL product you would like to use 
+
+4. Enter a name for your database. It will default to `MySQLDB`
+
+5. Choose where you would like to save the file and click save. 
+
+6. You will now have a .sql file saved to the folder you choose which will create the database you designed. 
+
+
+
